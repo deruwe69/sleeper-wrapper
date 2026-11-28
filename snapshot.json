@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T07:42:31.657Z",
+  "generated_at": "2026-11-28T19:57:38.469Z",
   "snapshot_version": 2,
   "week": 12,
   "league": {
@@ -1829,11 +1829,11 @@
       "starter_ids": [
         "9228",
         "9224",
-        "12490",
+        "12512",
         "7547",
         "12501",
         "8130",
-        "12512",
+        "11635",
         "7839",
         "JAX"
       ],
@@ -1895,23 +1895,23 @@
           "search_rank": 14
         },
         {
-          "player_id": "12490",
-          "full_name": "Bhayshul Tuten",
-          "first_name": "Bhayshul",
-          "last_name": "Tuten",
+          "player_id": "12512",
+          "full_name": "Quinshon Judkins",
+          "first_name": "Quinshon",
+          "last_name": "Judkins",
           "position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "team": "JAX",
+          "team": "CLE",
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RB",
-          "depth_chart_order": 4,
+          "depth_chart_order": 1,
           "years_exp": 1,
           "age": 23,
-          "search_rank": 44
+          "search_rank": 45
         },
         {
           "player_id": "7547",
@@ -1971,23 +1971,23 @@
           "search_rank": 22
         },
         {
-          "player_id": "12512",
-          "full_name": "Quinshon Judkins",
-          "first_name": "Quinshon",
-          "last_name": "Judkins",
-          "position": "RB",
+          "player_id": "11635",
+          "full_name": "Ladd McConkey",
+          "first_name": "Ladd",
+          "last_name": "McConkey",
+          "position": "WR",
           "fantasy_positions": [
-            "RB"
+            "WR"
           ],
-          "team": "CLE",
+          "team": "LAC",
           "status": "Active",
           "injury_status": null,
           "injury_notes": null,
-          "depth_chart_position": "RB",
+          "depth_chart_position": "SWR",
           "depth_chart_order": 1,
-          "years_exp": 1,
-          "age": 23,
-          "search_rank": 45
+          "years_exp": 2,
+          "age": 25,
+          "search_rank": 35
         },
         {
           "player_id": "7839",
@@ -4684,7 +4684,7 @@
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "LWR",
-          "depth_chart_order": 6,
+          "depth_chart_order": 4,
           "years_exp": 10,
           "age": 32,
           "search_rank": 679
@@ -5002,8 +5002,8 @@
           ],
           "team": "CAR",
           "status": "Active",
-          "injury_status": "Questionable",
-          "injury_notes": "Soreness",
+          "injury_status": null,
+          "injury_notes": null,
           "depth_chart_position": "LWR",
           "depth_chart_order": 1,
           "years_exp": 1,
@@ -5213,8 +5213,8 @@
           ],
           "team": "CAR",
           "status": "Active",
-          "injury_status": "Questionable",
-          "injury_notes": "Soreness",
+          "injury_status": null,
+          "injury_notes": null,
           "depth_chart_position": "LWR",
           "depth_chart_order": 1,
           "years_exp": 1,
@@ -6850,7 +6850,7 @@
           "injury_status": "Out",
           "injury_notes": "Soreness",
           "depth_chart_position": "RB",
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "years_exp": 4,
           "age": 26,
           "search_rank": 17
@@ -7101,11 +7101,11 @@
       "starters": [
         "9228",
         "9224",
-        "12490",
+        "12512",
         "7547",
         "12501",
         "8130",
-        "12512",
+        "11635",
         "7839",
         "JAX"
       ],
@@ -8153,7 +8153,7 @@
       "injury_status": "IR",
       "injury_notes": "Sprain",
       "depth_chart_position": null,
-      "depth_chart_order": 6,
+      "depth_chart_order": 7,
       "years_exp": 3,
       "age": 25,
       "search_rank": 4
@@ -9768,7 +9768,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "RB",
-      "depth_chart_order": 6,
+      "depth_chart_order": 5,
       "years_exp": 1,
       "age": 23,
       "search_rank": 182
@@ -10224,7 +10224,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "TE",
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "years_exp": 0,
       "age": 23,
       "search_rank": 212
@@ -10338,7 +10338,7 @@
       "injury_status": "IR",
       "injury_notes": "Sprain",
       "depth_chart_position": "RB",
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "years_exp": 3,
       "age": 26,
       "search_rank": 228
@@ -11171,7 +11171,7 @@
       ],
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "TE",
       "depth_chart_order": 1,
@@ -12757,6 +12757,25 @@
       "search_rank": 499
     },
     {
+      "player_id": "6268",
+      "full_name": "Matthew Wright",
+      "first_name": "Matthew",
+      "last_name": "Wright",
+      "position": "K",
+      "fantasy_positions": [
+        "K"
+      ],
+      "team": "TEN",
+      "status": "Active",
+      "injury_status": null,
+      "injury_notes": null,
+      "depth_chart_position": null,
+      "depth_chart_order": null,
+      "years_exp": 7,
+      "age": 30,
+      "search_rank": 500
+    },
+    {
       "player_id": "12788",
       "full_name": "Will Sheppard",
       "first_name": "Will",
@@ -13819,25 +13838,6 @@
       "years_exp": 3,
       "age": 26,
       "search_rank": 546
-    },
-    {
-      "player_id": "12470",
-      "full_name": "Riley Leonard",
-      "first_name": "Riley",
-      "last_name": "Leonard",
-      "position": "QB",
-      "fantasy_positions": [
-        "QB"
-      ],
-      "team": "IND",
-      "status": "Active",
-      "injury_status": null,
-      "injury_notes": null,
-      "depth_chart_position": "QB",
-      "depth_chart_order": 3,
-      "years_exp": 1,
-      "age": 24,
-      "search_rank": 547
     }
   ],
   "metadata": {
