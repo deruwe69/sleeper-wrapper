@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:38:41.041Z",
+  "generated_at": "2026-12-05T20:25:04.690Z",
   "snapshot_version": 2,
   "week": 13,
   "league": {
@@ -73,10 +73,9 @@
     "avatar": "6ebd9409b8747b8f22f298f3796d18ce",
     "company_id": null,
     "league_id": "1395682393989328896",
-    "shard": 240,
-    "season": "2026",
-    "season_type": "regular",
     "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
     "scoring_settings": {
       "sack": 1,
       "qb_hit": 0,
@@ -227,18 +226,24 @@
       "st_ff": 0,
       "idp_tkl_ast": 0
     },
-    "last_message_id": "1434844373157175296",
+    "shard": 240,
+    "last_message_id": "1434977468439085056",
+    "draft_id": "1395682396505935872",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796456065981,
+    "last_message_time": 1796487798369,
     "last_pinned_message_id": null,
-    "draft_id": "1395682396505935872",
     "last_read_id": null,
     "previous_league_id": null,
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -256,11 +261,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 12
   },
   "nfl_state": {
@@ -1641,7 +1641,7 @@
           ],
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "injury_notes": null,
           "depth_chart_position": "RB",
           "depth_chart_order": 2,
@@ -2761,7 +2761,7 @@
             "WR"
           ],
           "team": "NE",
-          "status": "Inactive",
+          "status": "Active",
           "injury_status": "IR",
           "injury_notes": null,
           "depth_chart_position": "RWR",
@@ -2854,13 +2854,13 @@
       "team_name": null,
       "starter_ids": [
         "4046",
-        "5850",
+        "13345",
         "9509",
         "7569",
         "13296",
         "7553",
-        "13345",
-        "13968",
+        "5850",
+        "4195",
         "MIN"
       ],
       "player_ids": [
@@ -2871,8 +2871,8 @@
         "13296",
         "13337",
         "13345",
-        "13968",
         "4046",
+        "4195",
         "5850",
         "7553",
         "7569",
@@ -2902,23 +2902,23 @@
           "search_rank": 39
         },
         {
-          "player_id": "5850",
-          "full_name": "Josh Jacobs",
-          "first_name": "Josh",
-          "last_name": "Jacobs",
+          "player_id": "13345",
+          "full_name": "Jonah Coleman",
+          "first_name": "Jonah",
+          "last_name": "Coleman",
           "position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "team": "GB",
+          "team": "DEN",
           "status": "Active",
-          "injury_status": "Questionable",
-          "injury_notes": "Surgery",
+          "injury_status": null,
+          "injury_notes": null,
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
-          "years_exp": 7,
-          "age": 28,
-          "search_rank": 20
+          "years_exp": 0,
+          "age": 23,
+          "search_rank": 118
         },
         {
           "player_id": "9509",
@@ -2997,42 +2997,42 @@
           "search_rank": 67
         },
         {
-          "player_id": "13345",
-          "full_name": "Jonah Coleman",
-          "first_name": "Jonah",
-          "last_name": "Coleman",
+          "player_id": "5850",
+          "full_name": "Josh Jacobs",
+          "first_name": "Josh",
+          "last_name": "Jacobs",
           "position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "team": "DEN",
+          "team": "GB",
           "status": "Active",
-          "injury_status": null,
-          "injury_notes": null,
+          "injury_status": "Questionable",
+          "injury_notes": "Surgery",
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
-          "years_exp": 0,
-          "age": 23,
-          "search_rank": 118
+          "years_exp": 7,
+          "age": 28,
+          "search_rank": 20
         },
         {
-          "player_id": "13968",
-          "full_name": "Drew Stevens",
-          "first_name": "Drew",
-          "last_name": "Stevens",
+          "player_id": "4195",
+          "full_name": "Jake Elliott",
+          "first_name": "Jake",
+          "last_name": "Elliott",
           "position": "K",
           "fantasy_positions": [
             "K"
           ],
-          "team": "WAS",
+          "team": "PHI",
           "status": "Active",
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "K",
           "depth_chart_order": 1,
-          "years_exp": 0,
-          "age": 22,
-          "search_rank": 630
+          "years_exp": 9,
+          "age": 31,
+          "search_rank": 214
         },
         {
           "player_id": "MIN",
@@ -3085,7 +3085,7 @@
           ],
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "TE",
           "depth_chart_order": 1,
@@ -3189,25 +3189,6 @@
           "search_rank": 118
         },
         {
-          "player_id": "13968",
-          "full_name": "Drew Stevens",
-          "first_name": "Drew",
-          "last_name": "Stevens",
-          "position": "K",
-          "fantasy_positions": [
-            "K"
-          ],
-          "team": "WAS",
-          "status": "Active",
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "K",
-          "depth_chart_order": 1,
-          "years_exp": 0,
-          "age": 22,
-          "search_rank": 630
-        },
-        {
           "player_id": "4046",
           "full_name": "Patrick Mahomes",
           "first_name": "Patrick",
@@ -3225,6 +3206,25 @@
           "years_exp": 9,
           "age": 31,
           "search_rank": 39
+        },
+        {
+          "player_id": "4195",
+          "full_name": "Jake Elliott",
+          "first_name": "Jake",
+          "last_name": "Elliott",
+          "position": "K",
+          "fantasy_positions": [
+            "K"
+          ],
+          "team": "PHI",
+          "status": "Active",
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "K",
+          "depth_chart_order": 1,
+          "years_exp": 9,
+          "age": 31,
+          "search_rank": 214
         },
         {
           "player_id": "5850",
@@ -4913,7 +4913,7 @@
         "1466",
         "7526",
         "11539",
-        "0"
+        "PHI"
       ],
       "player_ids": [
         "11539",
@@ -5085,6 +5085,25 @@
           "years_exp": 3,
           "age": 27,
           "search_rank": 148
+        },
+        {
+          "player_id": "PHI",
+          "full_name": "Philadelphia Eagles",
+          "first_name": "Philadelphia",
+          "last_name": "Eagles",
+          "position": "DEF",
+          "fantasy_positions": [
+            "DEF"
+          ],
+          "team": "PHI",
+          "status": null,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": null,
+          "depth_chart_order": null,
+          "years_exp": null,
+          "age": null,
+          "search_rank": null
         }
       ],
       "players": [
@@ -7191,8 +7210,8 @@
         "13296",
         "13337",
         "13345",
-        "13968",
         "4046",
+        "4195",
         "5850",
         "7553",
         "7569",
@@ -7205,13 +7224,13 @@
       "matchup_id": 1,
       "starters": [
         "4046",
-        "5850",
+        "13345",
         "9509",
         "7569",
         "13296",
         "7553",
-        "13345",
-        "13968",
+        "5850",
+        "4195",
         "MIN"
       ],
       "starters_points": [
@@ -7227,6 +7246,7 @@
       ],
       "players_points": {
         "4046": 13.2,
+        "4195": 0,
         "5850": 0,
         "7553": 0,
         "7569": 0,
@@ -7239,7 +7259,6 @@
         "13296": 0,
         "13337": 6,
         "13345": 0,
-        "13968": 0,
         "MIN": 0
       }
     },
@@ -7460,7 +7479,7 @@
         "1466",
         "7526",
         "11539",
-        "0"
+        "PHI"
       ],
       "starters_points": [
         0,
@@ -7679,6 +7698,79 @@
     }
   ],
   "transactions": [
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1796487798337,
+      "settings": null,
+      "leg": 13,
+      "draft_picks": [],
+      "creator": "453866975160954880",
+      "transaction_id": "1434977468300677120",
+      "adds": {
+        "4195": 5
+      },
+      "drops": {
+        "13968": 5
+      },
+      "consenter_ids": [
+        5
+      ],
+      "roster_ids": [
+        5
+      ],
+      "status_updated": 1796487798337,
+      "waiver_budget": [],
+      "added_players": [
+        {
+          "roster_id": 5,
+          "player": {
+            "player_id": "4195",
+            "full_name": "Jake Elliott",
+            "first_name": "Jake",
+            "last_name": "Elliott",
+            "position": "K",
+            "fantasy_positions": [
+              "K"
+            ],
+            "team": "PHI",
+            "status": "Active",
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": "K",
+            "depth_chart_order": 1,
+            "years_exp": 9,
+            "age": 31,
+            "search_rank": 214
+          }
+        }
+      ],
+      "dropped_players": [
+        {
+          "roster_id": 5,
+          "player": {
+            "player_id": "13968",
+            "full_name": "Drew Stevens",
+            "first_name": "Drew",
+            "last_name": "Stevens",
+            "position": "K",
+            "fantasy_positions": [
+              "K"
+            ],
+            "team": "WAS",
+            "status": "Active",
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": "K",
+            "depth_chart_order": 1,
+            "years_exp": 0,
+            "age": 22,
+            "search_rank": 630
+          }
+        }
+      ]
+    },
     {
       "status": "complete",
       "type": "free_agent",
@@ -8808,7 +8900,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "TE",
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "years_exp": 0,
       "age": 23,
       "search_rank": 140
@@ -9036,7 +9128,7 @@
       "injury_status": "Out",
       "injury_notes": null,
       "depth_chart_position": "K",
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "years_exp": 9,
       "age": 31,
       "search_rank": 155
@@ -9203,7 +9295,7 @@
         "WR"
       ],
       "team": "TB",
-      "status": "Inactive",
+      "status": "Active",
       "injury_status": "IR",
       "injury_notes": "Sprain",
       "depth_chart_position": "LWR",
@@ -10028,25 +10120,6 @@
       "years_exp": 0,
       "age": 24,
       "search_rank": 212
-    },
-    {
-      "player_id": "4195",
-      "full_name": "Jake Elliott",
-      "first_name": "Jake",
-      "last_name": "Elliott",
-      "position": "K",
-      "fantasy_positions": [
-        "K"
-      ],
-      "team": "PHI",
-      "status": "Active",
-      "injury_status": null,
-      "injury_notes": null,
-      "depth_chart_position": "K",
-      "depth_chart_order": 1,
-      "years_exp": 9,
-      "age": 31,
-      "search_rank": 214
     },
     {
       "player_id": "2118",
@@ -13600,6 +13673,25 @@
       "years_exp": 18,
       "age": 40,
       "search_rank": 544
+    },
+    {
+      "player_id": "6866",
+      "full_name": "KJ Hill",
+      "first_name": "KJ",
+      "last_name": "Hill",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "LAC",
+      "status": "Active",
+      "injury_status": null,
+      "injury_notes": null,
+      "depth_chart_position": null,
+      "depth_chart_order": null,
+      "years_exp": 2,
+      "age": 24,
+      "search_rank": 545
     }
   ],
   "metadata": {
