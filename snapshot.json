@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:25:04.690Z",
+  "generated_at": "2026-12-06T07:26:06.794Z",
   "snapshot_version": 2,
   "week": 13,
   "league": {
@@ -226,17 +226,17 @@
       "st_ff": 0,
       "idp_tkl_ast": 0
     },
+    "last_message_id": "1435160394762031104",
     "shard": 240,
-    "last_message_id": "1434977468439085056",
-    "draft_id": "1395682396505935872",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796487798369,
+    "last_message_time": 1796531411403,
     "last_pinned_message_id": null,
+    "draft_id": "1395682396505935872",
     "last_read_id": null,
     "previous_league_id": null,
     "bracket_id": null,
@@ -406,7 +406,7 @@
         "injury_status": "Out",
         "injury_notes": "Soreness",
         "depth_chart_position": "SWR",
-        "depth_chart_order": 9,
+        "depth_chart_order": 7,
         "years_exp": 7,
         "age": 30,
         "search_rank": 130
@@ -446,7 +446,7 @@
         "depth_chart_position": "LWR",
         "depth_chart_order": 2,
         "years_exp": 0,
-        "age": 22,
+        "age": 23,
         "search_rank": 153
       },
       {
@@ -617,7 +617,7 @@
         "injury_status": "Out",
         "injury_notes": "Surgery",
         "depth_chart_position": "LWR",
-        "depth_chart_order": 10,
+        "depth_chart_order": 8,
         "years_exp": 0,
         "age": 22,
         "search_rank": 156
@@ -638,7 +638,7 @@
         "depth_chart_position": "LWR",
         "depth_chart_order": 2,
         "years_exp": 0,
-        "age": 22,
+        "age": 23,
         "search_rank": 153
       },
       {
@@ -674,7 +674,7 @@
         "injury_status": "Out",
         "injury_notes": "Soreness",
         "depth_chart_position": "SWR",
-        "depth_chart_order": 9,
+        "depth_chart_order": 7,
         "years_exp": 7,
         "age": 30,
         "search_rank": 130
@@ -920,7 +920,7 @@
           "injury_status": "Out",
           "injury_notes": "Soreness",
           "depth_chart_position": "SWR",
-          "depth_chart_order": 9,
+          "depth_chart_order": 7,
           "years_exp": 7,
           "age": 30,
           "search_rank": 130
@@ -960,7 +960,7 @@
           "depth_chart_position": "LWR",
           "depth_chart_order": 2,
           "years_exp": 0,
-          "age": 22,
+          "age": 23,
           "search_rank": 153
         },
         {
@@ -1131,7 +1131,7 @@
           "injury_status": "Out",
           "injury_notes": "Surgery",
           "depth_chart_position": "LWR",
-          "depth_chart_order": 10,
+          "depth_chart_order": 8,
           "years_exp": 0,
           "age": 22,
           "search_rank": 156
@@ -1152,7 +1152,7 @@
           "depth_chart_position": "LWR",
           "depth_chart_order": 2,
           "years_exp": 0,
-          "age": 22,
+          "age": 23,
           "search_rank": 153
         },
         {
@@ -1188,7 +1188,7 @@
           "injury_status": "Out",
           "injury_notes": "Soreness",
           "depth_chart_position": "SWR",
-          "depth_chart_order": 9,
+          "depth_chart_order": 7,
           "years_exp": 7,
           "age": 30,
           "search_rank": 130
@@ -1644,7 +1644,7 @@
           "injury_status": "Out",
           "injury_notes": null,
           "depth_chart_position": "RB",
-          "depth_chart_order": 2,
+          "depth_chart_order": 8,
           "years_exp": 0,
           "age": 23,
           "search_rank": 52
@@ -2058,11 +2058,11 @@
             "RB"
           ],
           "team": "DEN",
-          "status": "Inactive",
-          "injury_status": "IR",
+          "status": "Active",
+          "injury_status": "Questionable",
           "injury_notes": null,
           "depth_chart_position": "RB",
-          "depth_chart_order": 6,
+          "depth_chart_order": 2,
           "years_exp": 1,
           "age": 25,
           "search_rank": 56
@@ -2762,10 +2762,10 @@
           ],
           "team": "NE",
           "status": "Active",
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "injury_notes": null,
           "depth_chart_position": "RWR",
-          "depth_chart_order": 6,
+          "depth_chart_order": 1,
           "years_exp": 4,
           "age": 26,
           "search_rank": 117
@@ -3069,7 +3069,7 @@
           "injury_status": "Out",
           "injury_notes": null,
           "depth_chart_position": "RB",
-          "depth_chart_order": 5,
+          "depth_chart_order": 6,
           "years_exp": 1,
           "age": 24,
           "search_rank": 37
@@ -3523,7 +3523,7 @@
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "SWR",
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "years_exp": 3,
           "age": 25,
           "search_rank": 484
@@ -3829,7 +3829,7 @@
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "SWR",
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "years_exp": 3,
           "age": 25,
           "search_rank": 484
@@ -4392,7 +4392,7 @@
       "display_name": "FLOtterDreier",
       "team_name": null,
       "starter_ids": [
-        "13269",
+        "11557",
         "8132",
         "8228",
         "11783",
@@ -4400,13 +4400,13 @@
         "5906",
         "8408",
         "7042",
-        "IND"
+        "DET"
       ],
       "player_ids": [
         "10236",
+        "11557",
         "11783",
         "11834",
-        "13269",
         "3286",
         "421",
         "5906",
@@ -4417,28 +4417,28 @@
         "8132",
         "8228",
         "8408",
-        "IND"
+        "DET"
       ],
       "reserve_ids": [],
       "starters": [
         {
-          "player_id": "13269",
-          "full_name": "Fernando Mendoza",
-          "first_name": "Fernando",
-          "last_name": "Mendoza",
+          "player_id": "11557",
+          "full_name": "Joe Milton",
+          "first_name": "Joe",
+          "last_name": "Milton",
           "position": "QB",
           "fantasy_positions": [
             "QB"
           ],
-          "team": "LV",
+          "team": "PHI",
           "status": "Active",
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "QB",
           "depth_chart_order": 1,
-          "years_exp": 0,
-          "age": 23,
-          "search_rank": 108
+          "years_exp": 2,
+          "age": 26,
+          "search_rank": 503
         },
         {
           "player_id": "8132",
@@ -4574,15 +4574,15 @@
           "search_rank": 288
         },
         {
-          "player_id": "IND",
-          "full_name": "Indianapolis Colts",
-          "first_name": "Indianapolis",
-          "last_name": "Colts",
+          "player_id": "DET",
+          "full_name": "Detroit Lions",
+          "first_name": "Detroit",
+          "last_name": "Lions",
           "position": "DEF",
           "fantasy_positions": [
             "DEF"
           ],
-          "team": "IND",
+          "team": "DET",
           "status": null,
           "injury_status": null,
           "injury_notes": null,
@@ -4612,6 +4612,25 @@
           "years_exp": 3,
           "age": 27,
           "search_rank": 81
+        },
+        {
+          "player_id": "11557",
+          "full_name": "Joe Milton",
+          "first_name": "Joe",
+          "last_name": "Milton",
+          "position": "QB",
+          "fantasy_positions": [
+            "QB"
+          ],
+          "team": "PHI",
+          "status": "Active",
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "QB",
+          "depth_chart_order": 1,
+          "years_exp": 2,
+          "age": 26,
+          "search_rank": 503
         },
         {
           "player_id": "11783",
@@ -4650,25 +4669,6 @@
           "years_exp": 2,
           "age": 28,
           "search_rank": 209
-        },
-        {
-          "player_id": "13269",
-          "full_name": "Fernando Mendoza",
-          "first_name": "Fernando",
-          "last_name": "Mendoza",
-          "position": "QB",
-          "fantasy_positions": [
-            "QB"
-          ],
-          "team": "LV",
-          "status": "Active",
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "QB",
-          "depth_chart_order": 1,
-          "years_exp": 0,
-          "age": 23,
-          "search_rank": 108
         },
         {
           "player_id": "3286",
@@ -4861,15 +4861,15 @@
           "search_rank": 91
         },
         {
-          "player_id": "IND",
-          "full_name": "Indianapolis Colts",
-          "first_name": "Indianapolis",
-          "last_name": "Colts",
+          "player_id": "DET",
+          "full_name": "Detroit Lions",
+          "first_name": "Detroit",
+          "last_name": "Lions",
           "position": "DEF",
           "fantasy_positions": [
             "DEF"
           ],
-          "team": "IND",
+          "team": "DET",
           "status": null,
           "injury_status": null,
           "injury_notes": null,
@@ -5231,11 +5231,11 @@
             "WR"
           ],
           "team": "TEN",
-          "status": "Active",
-          "injury_status": "Out",
+          "status": "Inactive",
+          "injury_status": "IR",
           "injury_notes": null,
           "depth_chart_position": null,
-          "depth_chart_order": 9,
+          "depth_chart_order": 7,
           "years_exp": 1,
           "age": 24,
           "search_rank": 175
@@ -5346,7 +5346,7 @@
           ],
           "team": "SF",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "QB",
           "depth_chart_order": 1,
@@ -7390,9 +7390,9 @@
       "points": 0,
       "players": [
         "10236",
+        "11557",
         "11783",
         "11834",
-        "13269",
         "3286",
         "421",
         "5906",
@@ -7403,13 +7403,13 @@
         "8132",
         "8228",
         "8408",
-        "IND"
+        "DET"
       ],
       "roster_id": 8,
       "custom_points": null,
       "matchup_id": 2,
       "starters": [
-        "13269",
+        "11557",
         "8132",
         "8228",
         "11783",
@@ -7417,7 +7417,7 @@
         "5906",
         "8408",
         "7042",
-        "IND"
+        "DET"
       ],
       "starters_points": [
         0,
@@ -7442,10 +7442,10 @@
         "8228": 0,
         "8408": 0,
         "10236": 0,
+        "11557": 0,
         "11783": 0,
         "11834": 0,
-        "13269": 0,
-        "IND": 0
+        "DET": 0
       }
     },
     {
@@ -7702,6 +7702,152 @@
       "status": "complete",
       "type": "free_agent",
       "metadata": null,
+      "created": 1796531411366,
+      "settings": null,
+      "leg": 13,
+      "draft_picks": [],
+      "creator": "1395681033910755328",
+      "transaction_id": "1435160394606866432",
+      "adds": {
+        "DET": 8
+      },
+      "drops": {
+        "IND": 8
+      },
+      "consenter_ids": [
+        8
+      ],
+      "roster_ids": [
+        8
+      ],
+      "status_updated": 1796531411366,
+      "waiver_budget": [],
+      "added_players": [
+        {
+          "roster_id": 8,
+          "player": {
+            "player_id": "DET",
+            "full_name": "Detroit Lions",
+            "first_name": "Detroit",
+            "last_name": "Lions",
+            "position": "DEF",
+            "fantasy_positions": [
+              "DEF"
+            ],
+            "team": "DET",
+            "status": null,
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": null,
+            "depth_chart_order": null,
+            "years_exp": null,
+            "age": null,
+            "search_rank": null
+          }
+        }
+      ],
+      "dropped_players": [
+        {
+          "roster_id": 8,
+          "player": {
+            "player_id": "IND",
+            "full_name": "Indianapolis Colts",
+            "first_name": "Indianapolis",
+            "last_name": "Colts",
+            "position": "DEF",
+            "fantasy_positions": [
+              "DEF"
+            ],
+            "team": "IND",
+            "status": null,
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": null,
+            "depth_chart_order": null,
+            "years_exp": null,
+            "age": null,
+            "search_rank": null
+          }
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1796531365668,
+      "settings": null,
+      "leg": 13,
+      "draft_picks": [],
+      "creator": "1395681033910755328",
+      "transaction_id": "1435160202931351552",
+      "adds": {
+        "11557": 8
+      },
+      "drops": {
+        "13269": 8
+      },
+      "consenter_ids": [
+        8
+      ],
+      "roster_ids": [
+        8
+      ],
+      "status_updated": 1796531365668,
+      "waiver_budget": [],
+      "added_players": [
+        {
+          "roster_id": 8,
+          "player": {
+            "player_id": "11557",
+            "full_name": "Joe Milton",
+            "first_name": "Joe",
+            "last_name": "Milton",
+            "position": "QB",
+            "fantasy_positions": [
+              "QB"
+            ],
+            "team": "PHI",
+            "status": "Active",
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": "QB",
+            "depth_chart_order": 1,
+            "years_exp": 2,
+            "age": 26,
+            "search_rank": 503
+          }
+        }
+      ],
+      "dropped_players": [
+        {
+          "roster_id": 8,
+          "player": {
+            "player_id": "13269",
+            "full_name": "Fernando Mendoza",
+            "first_name": "Fernando",
+            "last_name": "Mendoza",
+            "position": "QB",
+            "fantasy_positions": [
+              "QB"
+            ],
+            "team": "LV",
+            "status": "Active",
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": "QB",
+            "depth_chart_order": 1,
+            "years_exp": 0,
+            "age": 23,
+            "search_rank": 108
+          }
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
       "created": 1796487798337,
       "settings": null,
       "leg": 13,
@@ -7954,11 +8100,11 @@
               "RB"
             ],
             "team": "DEN",
-            "status": "Inactive",
-            "injury_status": "IR",
+            "status": "Active",
+            "injury_status": "Questionable",
             "injury_notes": null,
             "depth_chart_position": "RB",
-            "depth_chart_order": 6,
+            "depth_chart_order": 2,
             "years_exp": 1,
             "age": 25,
             "search_rank": 56
@@ -8064,7 +8210,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "years_exp": 7,
       "age": 29,
       "search_rank": 17
@@ -8159,7 +8305,7 @@
       "injury_status": "IR",
       "injury_notes": "Surgery",
       "depth_chart_position": null,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "years_exp": 7,
       "age": 31,
       "search_rank": 55
@@ -8235,7 +8381,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "RB",
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "years_exp": 4,
       "age": 27,
       "search_rank": 80
@@ -8349,7 +8495,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "RB",
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "years_exp": 9,
       "age": 31,
       "search_rank": 92
@@ -8422,10 +8568,10 @@
       ],
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "injury_notes": null,
       "depth_chart_position": "TE",
-      "depth_chart_order": 1,
+      "depth_chart_order": 4,
       "years_exp": 4,
       "age": 27,
       "search_rank": 97
@@ -8520,7 +8666,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": null,
-      "depth_chart_order": 7,
+      "depth_chart_order": 6,
       "years_exp": 4,
       "age": 25,
       "search_rank": 105
@@ -8543,6 +8689,25 @@
       "years_exp": 6,
       "age": 29,
       "search_rank": 107
+    },
+    {
+      "player_id": "13269",
+      "full_name": "Fernando Mendoza",
+      "first_name": "Fernando",
+      "last_name": "Mendoza",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": "LV",
+      "status": "Active",
+      "injury_status": null,
+      "injury_notes": null,
+      "depth_chart_position": "QB",
+      "depth_chart_order": 1,
+      "years_exp": 0,
+      "age": 23,
+      "search_rank": 108
     },
     {
       "player_id": "13330",
@@ -8577,7 +8742,7 @@
       "injury_status": "IR",
       "injury_notes": "Strain",
       "depth_chart_position": "RB",
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "years_exp": 2,
       "age": 27,
       "search_rank": 110
@@ -8615,7 +8780,7 @@
       "injury_status": "IR",
       "injury_notes": "Surgery",
       "depth_chart_position": "SWR",
-      "depth_chart_order": 11,
+      "depth_chart_order": 9,
       "years_exp": 0,
       "age": 23,
       "search_rank": 112
@@ -8710,7 +8875,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "RB",
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "years_exp": 3,
       "age": 25,
       "search_rank": 122
@@ -9223,7 +9388,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "RB",
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "years_exp": 3,
       "age": 27,
       "search_rank": 161
@@ -9296,10 +9461,10 @@
       ],
       "team": "TB",
       "status": "Active",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "injury_notes": "Sprain",
       "depth_chart_position": "LWR",
-      "depth_chart_order": 7,
+      "depth_chart_order": 5,
       "years_exp": 2,
       "age": 24,
       "search_rank": 165
@@ -9546,7 +9711,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "TE",
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "years_exp": 4,
       "age": 27,
       "search_rank": 178
@@ -9850,7 +10015,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "years_exp": 1,
       "age": 24,
       "search_rank": 195
@@ -9866,7 +10031,7 @@
       ],
       "team": "SEA",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "SWR",
       "depth_chart_order": 2,
@@ -10059,7 +10224,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 7,
+      "depth_chart_order": 6,
       "years_exp": 8,
       "age": 30,
       "search_rank": 210
@@ -10420,7 +10585,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": null,
-      "depth_chart_order": 10,
+      "depth_chart_order": 8,
       "years_exp": 2,
       "age": 26,
       "search_rank": 244
@@ -11407,8 +11572,8 @@
       "status": "Active",
       "injury_status": null,
       "injury_notes": null,
-      "depth_chart_position": null,
-      "depth_chart_order": null,
+      "depth_chart_position": "RWR",
+      "depth_chart_order": 5,
       "years_exp": 6,
       "age": 29,
       "search_rank": 397
@@ -11939,8 +12104,8 @@
       "status": "Active",
       "injury_status": null,
       "injury_notes": null,
-      "depth_chart_position": null,
-      "depth_chart_order": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 8,
       "years_exp": 1,
       "age": 23,
       "search_rank": 454
@@ -11978,7 +12143,7 @@
       "injury_status": "IR",
       "injury_notes": "Sprain",
       "depth_chart_position": "RB",
-      "depth_chart_order": 6,
+      "depth_chart_order": 5,
       "years_exp": 2,
       "age": 26,
       "search_rank": 454
@@ -12531,7 +12696,7 @@
       "depth_chart_position": "QB",
       "depth_chart_order": 3,
       "years_exp": 1,
-      "age": 25,
+      "age": 26,
       "search_rank": 492
     },
     {
@@ -12839,25 +13004,6 @@
       "search_rank": 503
     },
     {
-      "player_id": "11557",
-      "full_name": "Joe Milton",
-      "first_name": "Joe",
-      "last_name": "Milton",
-      "position": "QB",
-      "fantasy_positions": [
-        "QB"
-      ],
-      "team": "PHI",
-      "status": "Active",
-      "injury_status": null,
-      "injury_notes": null,
-      "depth_chart_position": "QB",
-      "depth_chart_order": 1,
-      "years_exp": 2,
-      "age": 26,
-      "search_rank": 503
-    },
-    {
       "player_id": "1706",
       "full_name": "Jack Doyle",
       "first_name": "Jack",
@@ -12943,8 +13089,8 @@
         "WR"
       ],
       "team": "LAC",
-      "status": "Active",
-      "injury_status": "Out",
+      "status": "Inactive",
+      "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "RWR",
       "depth_chart_order": 9,
@@ -13422,7 +13568,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "TE",
-      "depth_chart_order": 6,
+      "depth_chart_order": 5,
       "years_exp": 0,
       "age": 22,
       "search_rank": 530
@@ -13593,7 +13739,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "RB",
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "years_exp": 3,
       "age": 28,
       "search_rank": 541
