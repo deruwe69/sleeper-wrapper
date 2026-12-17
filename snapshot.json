@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:00:03.340Z",
+  "generated_at": "2026-12-17T05:46:33.366Z",
   "snapshot_version": 2,
   "week": 15,
   "league": {
@@ -227,17 +227,17 @@
     "season_type": "regular",
     "shard": 240,
     "sport": "nfl",
-    "last_message_id": "1439010082317688832",
+    "last_message_id": "1439095686439145472",
+    "draft_id": "1395682396505935872",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797449248440,
+    "last_message_time": 1797469658053,
     "last_pinned_message_id": null,
     "last_read_id": null,
-    "draft_id": "1395682396505935872",
     "previous_league_id": null,
     "bracket_id": 1438820101842296800,
     "bracket_overrides_id": null,
@@ -617,7 +617,7 @@
         "injury_status": "Questionable",
         "injury_notes": "Surgery",
         "depth_chart_position": "LWR",
-        "depth_chart_order": 8,
+        "depth_chart_order": 11,
         "years_exp": 0,
         "age": 22,
         "search_rank": 156
@@ -1131,7 +1131,7 @@
           "injury_status": "Questionable",
           "injury_notes": "Surgery",
           "depth_chart_position": "LWR",
-          "depth_chart_order": 8,
+          "depth_chart_order": 11,
           "years_exp": 0,
           "age": 22,
           "search_rank": 156
@@ -2729,7 +2729,7 @@
           "depth_chart_position": "RB",
           "depth_chart_order": 3,
           "years_exp": 6,
-          "age": 27,
+          "age": 28,
           "search_rank": 68
         },
         {
@@ -4913,7 +4913,7 @@
         "1466",
         "11646",
         "11539",
-        "PHI"
+        "BAL"
       ],
       "player_ids": [
         "11539",
@@ -4929,8 +4929,8 @@
         "8148",
         "8183",
         "9500",
-        "LAR",
-        "PHI"
+        "BAL",
+        "LAR"
       ],
       "reserve_ids": [],
       "starters": [
@@ -5087,15 +5087,15 @@
           "search_rank": 148
         },
         {
-          "player_id": "PHI",
-          "full_name": "Philadelphia Eagles",
-          "first_name": "Philadelphia",
-          "last_name": "Eagles",
+          "player_id": "BAL",
+          "full_name": "Baltimore Ravens",
+          "first_name": "Baltimore",
+          "last_name": "Ravens",
           "position": "DEF",
           "fantasy_positions": [
             "DEF"
           ],
-          "team": "PHI",
+          "team": "BAL",
           "status": null,
           "injury_status": null,
           "injury_notes": null,
@@ -5355,15 +5355,15 @@
           "search_rank": 111
         },
         {
-          "player_id": "LAR",
-          "full_name": "Los Angeles Rams",
-          "first_name": "Los Angeles",
-          "last_name": "Rams",
+          "player_id": "BAL",
+          "full_name": "Baltimore Ravens",
+          "first_name": "Baltimore",
+          "last_name": "Ravens",
           "position": "DEF",
           "fantasy_positions": [
             "DEF"
           ],
-          "team": "LAR",
+          "team": "BAL",
           "status": null,
           "injury_status": null,
           "injury_notes": null,
@@ -5374,15 +5374,15 @@
           "search_rank": null
         },
         {
-          "player_id": "PHI",
-          "full_name": "Philadelphia Eagles",
-          "first_name": "Philadelphia",
-          "last_name": "Eagles",
+          "player_id": "LAR",
+          "full_name": "Los Angeles Rams",
+          "first_name": "Los Angeles",
+          "last_name": "Rams",
           "position": "DEF",
           "fantasy_positions": [
             "DEF"
           ],
-          "team": "PHI",
+          "team": "LAR",
           "status": null,
           "injury_status": null,
           "injury_notes": null,
@@ -7464,8 +7464,8 @@
         "8148",
         "8183",
         "9500",
-        "LAR",
-        "PHI"
+        "BAL",
+        "LAR"
       ],
       "roster_id": 9,
       "custom_points": null,
@@ -7479,7 +7479,7 @@
         "1466",
         "11646",
         "11539",
-        "PHI"
+        "BAL"
       ],
       "starters_points": [
         0,
@@ -7506,8 +7506,8 @@
         "12507": 0,
         "12526": 0,
         "12534": 0,
-        "LAR": 0,
-        "PHI": 0
+        "BAL": 0,
+        "LAR": 0
       }
     },
     {
@@ -7698,6 +7698,79 @@
     }
   ],
   "transactions": [
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1797469658029,
+      "settings": null,
+      "leg": 15,
+      "draft_picks": [],
+      "creator": "1396032341691858944",
+      "transaction_id": "1439095686338453504",
+      "adds": {
+        "BAL": 9
+      },
+      "consenter_ids": [
+        9
+      ],
+      "drops": {
+        "PHI": 9
+      },
+      "roster_ids": [
+        9
+      ],
+      "status_updated": 1797469658029,
+      "waiver_budget": [],
+      "added_players": [
+        {
+          "roster_id": 9,
+          "player": {
+            "player_id": "BAL",
+            "full_name": "Baltimore Ravens",
+            "first_name": "Baltimore",
+            "last_name": "Ravens",
+            "position": "DEF",
+            "fantasy_positions": [
+              "DEF"
+            ],
+            "team": "BAL",
+            "status": null,
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": null,
+            "depth_chart_order": null,
+            "years_exp": null,
+            "age": null,
+            "search_rank": null
+          }
+        }
+      ],
+      "dropped_players": [
+        {
+          "roster_id": 9,
+          "player": {
+            "player_id": "PHI",
+            "full_name": "Philadelphia Eagles",
+            "first_name": "Philadelphia",
+            "last_name": "Eagles",
+            "position": "DEF",
+            "fantasy_positions": [
+              "DEF"
+            ],
+            "team": "PHI",
+            "status": null,
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": null,
+            "depth_chart_order": null,
+            "years_exp": null,
+            "age": null,
+            "search_rank": null
+          }
+        }
+      ]
+    },
     {
       "status": "complete",
       "type": "free_agent",
@@ -8577,7 +8650,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": null,
-      "depth_chart_order": 5,
+      "depth_chart_order": 7,
       "years_exp": 4,
       "age": 25,
       "search_rank": 105
@@ -8748,7 +8821,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "RB",
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "years_exp": 3,
       "age": 25,
       "search_rank": 122
@@ -9432,7 +9505,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": null,
-      "depth_chart_order": 6,
+      "depth_chart_order": 9,
       "years_exp": 1,
       "age": 25,
       "search_rank": 175
@@ -13593,7 +13666,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "TE",
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "years_exp": 0,
       "age": 22,
       "search_rank": 530
@@ -13688,7 +13761,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "RB",
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "years_exp": 0,
       "age": 24,
       "search_rank": 534
