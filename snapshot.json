@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:00:26.181Z",
+  "generated_at": "2026-12-18T05:14:25.562Z",
   "snapshot_version": 2,
   "week": 15,
   "league": {
@@ -71,13 +71,13 @@
       "daily_waivers_last_ran": 26
     },
     "avatar": "6ebd9409b8747b8f22f298f3796d18ce",
-    "company_id": null,
     "league_id": "1395682393989328896",
+    "company_id": null,
+    "last_message_id": "1439472413271166976",
     "shard": 240,
     "season": "2026",
     "season_type": "regular",
     "sport": "nfl",
-    "last_message_id": "1439193850810744832",
     "scoring_settings": {
       "sack": 1,
       "qb_hit": 0,
@@ -235,15 +235,11 @@
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797493062263,
+    "last_message_time": 1797559476729,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "previous_league_id": null,
-    "bracket_id": 1438820101842296800,
-    "bracket_overrides_id": null,
     "group_id": null,
-    "loser_bracket_id": 1438820101842296800,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -261,6 +257,10 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438820101842296800,
+    "bracket_overrides_id": null,
+    "loser_bracket_id": 1438820101842296800,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 12
   },
   "nfl_state": {
@@ -595,7 +595,7 @@
         ],
         "team": "LAR",
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "injury_notes": null,
         "depth_chart_position": "SWR",
         "depth_chart_order": 1,
@@ -1109,7 +1109,7 @@
           ],
           "team": "LAR",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "SWR",
           "depth_chart_order": 1,
@@ -1430,8 +1430,8 @@
           ],
           "team": "SF",
           "status": "Active",
-          "injury_status": "Questionable",
-          "injury_notes": null,
+          "injury_status": "Out",
+          "injury_notes": "Tendinitis",
           "depth_chart_position": "LWR",
           "depth_chart_order": 1,
           "years_exp": 12,
@@ -1660,8 +1660,8 @@
           ],
           "team": "SF",
           "status": "Active",
-          "injury_status": "Questionable",
-          "injury_notes": null,
+          "injury_status": "Out",
+          "injury_notes": "Tendinitis",
           "depth_chart_position": "LWR",
           "depth_chart_order": 1,
           "years_exp": 12,
@@ -3622,7 +3622,7 @@
           "depth_chart_position": "QB",
           "depth_chart_order": 1,
           "years_exp": 2,
-          "age": 25,
+          "age": 26,
           "search_rank": 20
         },
         {
@@ -4339,7 +4339,7 @@
           ],
           "team": "LAR",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RB",
           "depth_chart_order": 2,
@@ -5421,9 +5421,9 @@
         "4984",
         "7594",
         "9221",
-        "10229",
+        "2449",
         "8144",
-        "7002",
+        "7694",
         "11586",
         "11786",
         "BUF"
@@ -5435,12 +5435,12 @@
         "11786",
         "12517",
         "2449",
-        "4035",
         "4984",
         "5189",
         "6804",
         "7002",
         "7594",
+        "7694",
         "8144",
         "9221",
         "BUF"
@@ -5505,23 +5505,23 @@
           "search_rank": 1
         },
         {
-          "player_id": "10229",
-          "full_name": "Rashee Rice",
-          "first_name": "Rashee",
-          "last_name": "Rice",
+          "player_id": "2449",
+          "full_name": "Stefon Diggs",
+          "first_name": "Stefon",
+          "last_name": "Diggs",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "KC",
+          "team": "WAS",
           "status": "Active",
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "SWR",
           "depth_chart_order": 1,
-          "years_exp": 3,
-          "age": 26,
-          "search_rank": 30
+          "years_exp": 11,
+          "age": 33,
+          "search_rank": 105
         },
         {
           "player_id": "8144",
@@ -5543,23 +5543,23 @@
           "search_rank": 29
         },
         {
-          "player_id": "7002",
-          "full_name": "Juwan Johnson",
-          "first_name": "Juwan",
-          "last_name": "Johnson",
+          "player_id": "7694",
+          "full_name": "Tommy Tremble",
+          "first_name": "Tommy",
+          "last_name": "Tremble",
           "position": "TE",
           "fantasy_positions": [
             "TE"
           ],
-          "team": "NO",
+          "team": "CAR",
           "status": "Active",
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "TE",
           "depth_chart_order": 1,
-          "years_exp": 6,
-          "age": 30,
-          "search_rank": 103
+          "years_exp": 5,
+          "age": 26,
+          "search_rank": 597
         },
         {
           "player_id": "11586",
@@ -5735,25 +5735,6 @@
           "search_rank": 105
         },
         {
-          "player_id": "4035",
-          "full_name": "Alvin Kamara",
-          "first_name": "Alvin",
-          "last_name": "Kamara",
-          "position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "team": "NO",
-          "status": "Active",
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "RB",
-          "depth_chart_order": 3,
-          "years_exp": 9,
-          "age": 31,
-          "search_rank": 119
-        },
-        {
           "player_id": "4984",
           "full_name": "Josh Allen",
           "first_name": "Josh",
@@ -5847,6 +5828,25 @@
           "years_exp": 5,
           "age": 27,
           "search_rank": 66
+        },
+        {
+          "player_id": "7694",
+          "full_name": "Tommy Tremble",
+          "first_name": "Tommy",
+          "last_name": "Tremble",
+          "position": "TE",
+          "fantasy_positions": [
+            "TE"
+          ],
+          "team": "CAR",
+          "status": "Active",
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "TE",
+          "depth_chart_order": 1,
+          "years_exp": 5,
+          "age": 26,
+          "search_rank": 597
         },
         {
           "player_id": "8144",
@@ -6047,8 +6047,8 @@
           ],
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Questionable",
-          "injury_notes": "Sprain",
+          "injury_status": null,
+          "injury_notes": null,
           "depth_chart_position": "SWR",
           "depth_chart_order": 1,
           "years_exp": 3,
@@ -6334,8 +6334,8 @@
           ],
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Questionable",
-          "injury_notes": "Sprain",
+          "injury_status": null,
+          "injury_notes": null,
           "depth_chart_position": "SWR",
           "depth_chart_order": 1,
           "years_exp": 3,
@@ -6953,7 +6953,7 @@
   ],
   "matchups": [
     {
-      "points": 0,
+      "points": 9.5,
       "players": [
         "10219",
         "11620",
@@ -6990,7 +6990,7 @@
         0,
         0,
         0,
-        0,
+        9.5,
         0,
         0,
         0,
@@ -6999,7 +6999,7 @@
       "players_points": {
         "1166": 0,
         "4199": 0,
-        "5872": 0,
+        "5872": 9.5,
         "5892": 0,
         "9482": 0,
         "9484": 0,
@@ -7015,7 +7015,7 @@
       }
     },
     {
-      "points": 0,
+      "points": 15.6,
       "players": [
         "11584",
         "11604",
@@ -7052,14 +7052,14 @@
         0,
         0,
         0,
-        0,
+        15.6,
         0,
         0,
         0,
         0
       ],
       "players_points": {
-        "2216": 0,
+        "2216": 15.6,
         "4943": 0,
         "6650": 0,
         "6786": 0,
@@ -7077,7 +7077,7 @@
       }
     },
     {
-      "points": 0,
+      "points": 4.3,
       "players": [
         "11635",
         "12490",
@@ -7116,7 +7116,7 @@
         0,
         0,
         0,
-        0,
+        4.3,
         0,
         0
       ],
@@ -7128,7 +7128,7 @@
         "8130": 0,
         "9224": 0,
         "9228": 0,
-        "11635": 0,
+        "11635": 4.3,
         "12490": 0,
         "12501": 0,
         "12512": 0,
@@ -7449,7 +7449,7 @@
       }
     },
     {
-      "points": 0,
+      "points": 36.8,
       "players": [
         "11539",
         "11576",
@@ -7483,8 +7483,8 @@
       ],
       "starters_points": [
         0,
-        0,
-        0,
+        8.6,
+        28.2,
         0,
         0,
         0,
@@ -7494,16 +7494,16 @@
       ],
       "players_points": {
         "1466": 0,
-        "4034": 0,
+        "4034": 28.2,
         "6770": 0,
         "7526": 0,
         "8148": 0,
-        "8183": 0,
+        "8183": 28.58,
         "9500": 0,
         "11539": 0,
         "11576": 0,
         "11646": 0,
-        "12507": 0,
+        "12507": 8.6,
         "12526": 0,
         "12534": 0,
         "BAL": 0,
@@ -7519,12 +7519,12 @@
         "11786",
         "12517",
         "2449",
-        "4035",
         "4984",
         "5189",
         "6804",
         "7002",
         "7594",
+        "7694",
         "8144",
         "9221",
         "BUF"
@@ -7536,9 +7536,9 @@
         "4984",
         "7594",
         "9221",
-        "10229",
+        "2449",
         "8144",
-        "7002",
+        "7694",
         "11586",
         "11786",
         "BUF"
@@ -7556,12 +7556,12 @@
       ],
       "players_points": {
         "2449": 0,
-        "4035": 0,
         "4984": 0,
-        "5189": 0,
+        "5189": 7,
         "6804": 0,
         "7002": 0,
         "7594": 0,
+        "7694": 0,
         "8144": 0,
         "9221": 0,
         "10229": 0,
@@ -7635,7 +7635,7 @@
       }
     },
     {
-      "points": 0,
+      "points": 21.8,
       "players": [
         "11624",
         "12489",
@@ -7673,15 +7673,15 @@
         0,
         0,
         0,
+        13.8,
         0,
         0,
-        0,
-        0
+        8
       ],
       "players_points": {
         "2747": 0,
         "3294": 0,
-        "4217": 0,
+        "4217": 13.8,
         "4866": 0,
         "6083": 0,
         "7021": 0,
@@ -7693,11 +7693,84 @@
         "11624": 0,
         "12489": 0,
         "PIT": 0,
-        "SF": 0
+        "SF": 8
       }
     }
   ],
   "transactions": [
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1797559476693,
+      "settings": null,
+      "leg": 15,
+      "draft_picks": [],
+      "creator": "1396116465299496960",
+      "transaction_id": "1439472413120159744",
+      "adds": {
+        "7694": 10
+      },
+      "consenter_ids": [
+        10
+      ],
+      "drops": {
+        "4035": 10
+      },
+      "roster_ids": [
+        10
+      ],
+      "status_updated": 1797559476693,
+      "waiver_budget": [],
+      "added_players": [
+        {
+          "roster_id": 10,
+          "player": {
+            "player_id": "7694",
+            "full_name": "Tommy Tremble",
+            "first_name": "Tommy",
+            "last_name": "Tremble",
+            "position": "TE",
+            "fantasy_positions": [
+              "TE"
+            ],
+            "team": "CAR",
+            "status": "Active",
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": "TE",
+            "depth_chart_order": 1,
+            "years_exp": 5,
+            "age": 26,
+            "search_rank": 597
+          }
+        }
+      ],
+      "dropped_players": [
+        {
+          "roster_id": 10,
+          "player": {
+            "player_id": "4035",
+            "full_name": "Alvin Kamara",
+            "first_name": "Alvin",
+            "last_name": "Kamara",
+            "position": "RB",
+            "fantasy_positions": [
+              "RB"
+            ],
+            "team": "NO",
+            "status": "Active",
+            "injury_status": "Questionable",
+            "injury_notes": null,
+            "depth_chart_position": "RB",
+            "depth_chart_order": 3,
+            "years_exp": 9,
+            "age": 31,
+            "search_rank": 119
+          }
+        }
+      ]
+    },
     {
       "status": "complete",
       "type": "free_agent",
@@ -7711,12 +7784,12 @@
       "adds": {
         "13317": 7
       },
-      "drops": {
-        "8259": 7
-      },
       "consenter_ids": [
         7
       ],
+      "drops": {
+        "8259": 7
+      },
       "roster_ids": [
         7
       ],
@@ -7784,12 +7857,12 @@
       "adds": {
         "13296": 7
       },
-      "drops": {
-        "10955": 7
-      },
       "consenter_ids": [
         7
       ],
+      "drops": {
+        "10955": 7
+      },
       "roster_ids": [
         7
       ],
@@ -7857,12 +7930,12 @@
       "adds": {
         "BAL": 9
       },
-      "drops": {
-        "PHI": 9
-      },
       "consenter_ids": [
         9
       ],
+      "drops": {
+        "PHI": 9
+      },
       "roster_ids": [
         9
       ],
@@ -7930,12 +8003,12 @@
       "adds": {
         "12787": 3
       },
-      "drops": {
-        "12469": 3
-      },
       "consenter_ids": [
         3
       ],
+      "drops": {
+        "12469": 3
+      },
       "roster_ids": [
         3
       ],
@@ -8003,12 +8076,12 @@
       "adds": {
         "12489": 12
       },
-      "drops": {
-        "11579": 12
-      },
       "consenter_ids": [
         12
       ],
+      "drops": {
+        "11579": 12
+      },
       "roster_ids": [
         12
       ],
@@ -8076,12 +8149,12 @@
       "adds": {
         "NYJ": 3
       },
-      "drops": {
-        "CLE": 3
-      },
       "consenter_ids": [
         3
       ],
+      "drops": {
+        "CLE": 3
+      },
       "roster_ids": [
         3
       ],
@@ -8149,12 +8222,12 @@
       "adds": {
         "9229": 5
       },
-      "drops": {
-        "13337": 5
-      },
       "consenter_ids": [
         5
       ],
+      "drops": {
+        "13337": 5
+      },
       "roster_ids": [
         5
       ],
@@ -8606,7 +8679,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "years_exp": 0,
       "age": 22,
       "search_rank": 91
@@ -8663,7 +8736,7 @@
       "injury_status": "Out",
       "injury_notes": null,
       "depth_chart_position": "TE",
-      "depth_chart_order": 1,
+      "depth_chart_order": 5,
       "years_exp": 8,
       "age": 31,
       "search_rank": 94
@@ -8893,7 +8966,7 @@
       "depth_chart_position": "SWR",
       "depth_chart_order": 11,
       "years_exp": 0,
-      "age": 23,
+      "age": 24,
       "search_rank": 112
     },
     {
@@ -8933,6 +9006,25 @@
       "years_exp": 2,
       "age": 24,
       "search_rank": 114
+    },
+    {
+      "player_id": "4035",
+      "full_name": "Alvin Kamara",
+      "first_name": "Alvin",
+      "last_name": "Kamara",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "NO",
+      "status": "Active",
+      "injury_status": "Questionable",
+      "injury_notes": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 3,
+      "years_exp": 9,
+      "age": 31,
+      "search_rank": 119
     },
     {
       "player_id": "8259",
@@ -9157,7 +9249,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "TE",
-      "depth_chart_order": 3,
+      "depth_chart_order": 1,
       "years_exp": 0,
       "age": 23,
       "search_rank": 140
@@ -9176,7 +9268,7 @@
       "injury_status": "Out",
       "injury_notes": "Sprain",
       "depth_chart_position": "RB",
-      "depth_chart_order": 7,
+      "depth_chart_order": 6,
       "years_exp": 2,
       "age": 25,
       "search_rank": 141
@@ -9477,7 +9569,7 @@
       ],
       "team": "NYJ",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "RWR",
       "depth_chart_order": 2,
@@ -9800,10 +9892,10 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "injury_notes": null,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 3,
+      "depth_chart_order": 7,
       "years_exp": 1,
       "age": 24,
       "search_rank": 179
@@ -10221,7 +10313,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 6,
+      "depth_chart_order": 5,
       "years_exp": 3,
       "age": 25,
       "search_rank": 203
@@ -10299,7 +10391,7 @@
       "depth_chart_position": "SWR",
       "depth_chart_order": 2,
       "years_exp": 1,
-      "age": 23,
+      "age": 24,
       "search_rank": 208
     },
     {
@@ -10316,7 +10408,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 8,
+      "depth_chart_order": 7,
       "years_exp": 8,
       "age": 30,
       "search_rank": 210
@@ -10883,7 +10975,7 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "injury_notes": null,
       "depth_chart_position": "SWR",
       "depth_chart_order": 5,
@@ -11456,7 +11548,7 @@
       "injury_status": "Doubtful",
       "injury_notes": null,
       "depth_chart_position": "TE",
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "years_exp": 11,
       "age": 34,
       "search_rank": 355
@@ -11512,8 +11604,8 @@
       "status": "Active",
       "injury_status": null,
       "injury_notes": null,
-      "depth_chart_position": null,
-      "depth_chart_order": null,
+      "depth_chart_position": "RWR",
+      "depth_chart_order": 8,
       "years_exp": 1,
       "age": 25,
       "search_rank": 361
@@ -11722,7 +11814,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "TE",
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "years_exp": 9,
       "age": 32,
       "search_rank": 388
@@ -13891,25 +13983,6 @@
       "depth_chart_order": 4,
       "years_exp": 0,
       "age": 24,
-      "search_rank": 534
-    },
-    {
-      "player_id": "8250",
-      "full_name": "Tay Martin",
-      "first_name": "Tay",
-      "last_name": "Martin",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "DET",
-      "status": "Active",
-      "injury_status": null,
-      "injury_notes": null,
-      "depth_chart_position": "LWR",
-      "depth_chart_order": 4,
-      "years_exp": 4,
-      "age": 29,
       "search_rank": 534
     }
   ],
