@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:57:38.178Z",
+  "generated_at": "2026-12-19T16:58:55.756Z",
   "snapshot_version": 2,
   "week": 15,
   "league": {
@@ -73,6 +73,11 @@
     "avatar": "6ebd9409b8747b8f22f298f3796d18ce",
     "company_id": null,
     "league_id": "1395682393989328896",
+    "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "shard": 240,
+    "last_message_id": "1439472413271166976",
     "scoring_settings": {
       "sack": 1,
       "qb_hit": 0,
@@ -223,11 +228,6 @@
       "st_ff": 0,
       "idp_tkl_ast": 0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 240,
-    "sport": "nfl",
-    "last_message_id": "1439472413271166976",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -239,11 +239,6 @@
     "draft_id": "1395682396505935872",
     "last_read_id": null,
     "previous_league_id": null,
-    "group_id": null,
-    "bracket_id": 1438820101842296800,
-    "bracket_overrides_id": null,
-    "loser_bracket_id": 1438820101842296800,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -261,13 +256,18 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438820101842296800,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438820101842296800,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 12
   },
   "nfl_state": {
     "week": 15,
-    "leg": 15,
-    "season": "2026",
     "season_type": "regular",
+    "season": "2026",
+    "leg": 15,
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
@@ -9416,7 +9416,7 @@
         "K"
       ],
       "team": "BAL",
-      "status": "Inactive",
+      "status": "Active",
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "K",
@@ -12479,7 +12479,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "TE",
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "years_exp": 5,
       "age": 26,
       "search_rank": 454
