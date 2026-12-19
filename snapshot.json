@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:55:12.245Z",
+  "generated_at": "2026-12-19T05:03:45.967Z",
   "snapshot_version": 2,
   "week": 15,
   "league": {
@@ -617,7 +617,7 @@
         "injury_status": "Questionable",
         "injury_notes": "Surgery",
         "depth_chart_position": "LWR",
-        "depth_chart_order": 3,
+        "depth_chart_order": 2,
         "years_exp": 0,
         "age": 22,
         "search_rank": 156
@@ -1131,7 +1131,7 @@
           "injury_status": "Questionable",
           "injury_notes": "Surgery",
           "depth_chart_position": "LWR",
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "years_exp": 0,
           "age": 22,
           "search_rank": 156
@@ -1449,7 +1449,7 @@
           ],
           "team": "LV",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "TE",
           "depth_chart_order": 1,
@@ -1546,7 +1546,7 @@
           ],
           "team": "LV",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "TE",
           "depth_chart_order": 1,
@@ -1587,7 +1587,7 @@
           "injury_status": "Out",
           "injury_notes": null,
           "depth_chart_position": "RB",
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "years_exp": 2,
           "age": 25,
           "search_rank": 527
@@ -1606,7 +1606,7 @@
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RB",
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "years_exp": 1,
           "age": 24,
           "search_rank": 690
@@ -1739,7 +1739,7 @@
           "injury_status": "Out",
           "injury_notes": null,
           "depth_chart_position": "RB",
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "years_exp": 4,
           "age": 27,
           "search_rank": 151
@@ -8055,7 +8055,7 @@
             "injury_status": null,
             "injury_notes": null,
             "depth_chart_position": "RB",
-            "depth_chart_order": 1,
+            "depth_chart_order": 2,
             "years_exp": 1,
             "age": 22,
             "search_rank": 129
@@ -9154,7 +9154,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "RB",
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "years_exp": 1,
       "age": 22,
       "search_rank": 129
@@ -9420,7 +9420,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "K",
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "years_exp": 1,
       "age": 25,
       "search_rank": 150
@@ -9629,7 +9629,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "years_exp": 2,
       "age": 25,
       "search_rank": 165
@@ -9702,7 +9702,7 @@
       ],
       "team": "LV",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "LWR",
       "depth_chart_order": 3,
@@ -10161,7 +10161,7 @@
       "injury_status": "Out",
       "injury_notes": null,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 3,
+      "depth_chart_order": 7,
       "years_exp": 6,
       "age": 29,
       "search_rank": 194
@@ -10275,7 +10275,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "years_exp": 0,
       "age": 23,
       "search_rank": 201
@@ -10657,7 +10657,7 @@
       "depth_chart_position": null,
       "depth_chart_order": null,
       "years_exp": 2,
-      "age": 25,
+      "age": 26,
       "search_rank": 240
     },
     {
@@ -10692,8 +10692,8 @@
       "status": "Active",
       "injury_status": null,
       "injury_notes": null,
-      "depth_chart_position": "K",
-      "depth_chart_order": 1,
+      "depth_chart_position": null,
+      "depth_chart_order": null,
       "years_exp": 5,
       "age": 27,
       "search_rank": 241
@@ -13333,8 +13333,8 @@
       "status": "Active",
       "injury_status": null,
       "injury_notes": null,
-      "depth_chart_position": "RWR",
-      "depth_chart_order": 6,
+      "depth_chart_position": null,
+      "depth_chart_order": null,
       "years_exp": 1,
       "age": 24,
       "search_rank": 503
@@ -13920,10 +13920,10 @@
       ],
       "team": "NYG",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "years_exp": 3,
       "age": 25,
       "search_rank": 531
@@ -13948,6 +13948,25 @@
       "search_rank": 532
     },
     {
+      "player_id": "11145",
+      "full_name": "Tanner Brown",
+      "first_name": "Tanner",
+      "last_name": "Brown",
+      "position": "K",
+      "fantasy_positions": [
+        "K"
+      ],
+      "team": "NO",
+      "status": "Active",
+      "injury_status": null,
+      "injury_notes": null,
+      "depth_chart_position": null,
+      "depth_chart_order": null,
+      "years_exp": 3,
+      "age": 26,
+      "search_rank": 532
+    },
+    {
       "player_id": "5374",
       "full_name": "Justin Watson",
       "first_name": "Justin",
@@ -13964,25 +13983,6 @@
       "depth_chart_order": null,
       "years_exp": 8,
       "age": 30,
-      "search_rank": 534
-    },
-    {
-      "player_id": "13418",
-      "full_name": "Robert Henry Jr.",
-      "first_name": "Robert",
-      "last_name": "Henry Jr.",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "WAS",
-      "status": "Active",
-      "injury_status": null,
-      "injury_notes": null,
-      "depth_chart_position": "RB",
-      "depth_chart_order": 4,
-      "years_exp": 0,
-      "age": 24,
       "search_rank": 534
     }
   ],
