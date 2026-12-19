@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:58:55.756Z",
+  "generated_at": "2026-12-19T21:13:25.882Z",
   "snapshot_version": 2,
   "week": 15,
   "league": {
@@ -1392,7 +1392,7 @@
           ],
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
@@ -1774,7 +1774,7 @@
           ],
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
@@ -4795,7 +4795,7 @@
           ],
           "team": "NE",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
@@ -8561,11 +8561,11 @@
         "RB"
       ],
       "team": "ATL",
-      "status": "Inactive",
+      "status": "Active",
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "RB",
-      "depth_chart_order": 5,
+      "depth_chart_order": 2,
       "years_exp": 4,
       "age": 27,
       "search_rank": 80
@@ -9055,8 +9055,8 @@
         "QB"
       ],
       "team": "MIA",
-      "status": "Inactive",
-      "injury_status": "IR",
+      "status": "Active",
+      "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "QB",
       "depth_chart_order": 1,
@@ -10680,25 +10680,6 @@
       "search_rank": 241
     },
     {
-      "player_id": "7922",
-      "full_name": "Riley Patterson",
-      "first_name": "Riley",
-      "last_name": "Patterson",
-      "position": "K",
-      "fantasy_positions": [
-        "K"
-      ],
-      "team": "BAL",
-      "status": "Active",
-      "injury_status": null,
-      "injury_notes": null,
-      "depth_chart_position": null,
-      "depth_chart_order": null,
-      "years_exp": 5,
-      "age": 27,
-      "search_rank": 241
-    },
-    {
       "player_id": "11653",
       "full_name": "Charlie Smyth",
       "first_name": "Charlie",
@@ -10844,8 +10825,8 @@
       "status": "Active",
       "injury_status": null,
       "injury_notes": null,
-      "depth_chart_position": null,
-      "depth_chart_order": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 6,
       "years_exp": 3,
       "age": 27,
       "search_rank": 270
@@ -10975,7 +10956,7 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "injury_notes": null,
       "depth_chart_position": "SWR",
       "depth_chart_order": 5,
@@ -13321,25 +13302,6 @@
       "search_rank": 503
     },
     {
-      "player_id": "12889",
-      "full_name": "Beaux Collins",
-      "first_name": "Beaux",
-      "last_name": "Collins",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "ATL",
-      "status": "Active",
-      "injury_status": null,
-      "injury_notes": null,
-      "depth_chart_position": null,
-      "depth_chart_order": null,
-      "years_exp": 1,
-      "age": 24,
-      "search_rank": 503
-    },
-    {
       "player_id": "12471",
       "full_name": "DJ Giddens",
       "first_name": "DJ",
@@ -13806,7 +13768,7 @@
       ],
       "team": "KC",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "RB",
       "depth_chart_order": 3,
@@ -13983,6 +13945,44 @@
       "depth_chart_order": null,
       "years_exp": 8,
       "age": 30,
+      "search_rank": 534
+    },
+    {
+      "player_id": "13418",
+      "full_name": "Robert Henry Jr.",
+      "first_name": "Robert",
+      "last_name": "Henry Jr.",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "WAS",
+      "status": "Active",
+      "injury_status": null,
+      "injury_notes": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 4,
+      "years_exp": 0,
+      "age": 24,
+      "search_rank": 534
+    },
+    {
+      "player_id": "8250",
+      "full_name": "Tay Martin",
+      "first_name": "Tay",
+      "last_name": "Martin",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "team": "DET",
+      "status": "Active",
+      "injury_status": null,
+      "injury_notes": null,
+      "depth_chart_position": "LWR",
+      "depth_chart_order": 4,
+      "years_exp": 4,
+      "age": 29,
       "search_rank": 534
     }
   ],
