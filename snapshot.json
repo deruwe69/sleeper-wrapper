@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:54:01.187Z",
+  "generated_at": "2026-12-20T12:06:00.908Z",
   "snapshot_version": 2,
   "week": 15,
   "league": {
@@ -1315,7 +1315,7 @@
       "team_name": "Ball CATchers",
       "starter_ids": [
         "4943",
-        "12495",
+        "12472",
         "9753",
         "11632",
         "2216",
@@ -1363,23 +1363,23 @@
           "search_rank": 92
         },
         {
-          "player_id": "12495",
-          "full_name": "Ollie Gordon II",
-          "first_name": "Ollie",
-          "last_name": "Gordon II",
+          "player_id": "12472",
+          "full_name": "Raheim Sanders",
+          "first_name": "Raheim",
+          "last_name": "Sanders",
           "position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "team": "MIA",
+          "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable",
-          "injury_notes": "Soreness",
+          "injury_status": null,
+          "injury_notes": null,
           "depth_chart_position": "RB",
           "depth_chart_order": 1,
           "years_exp": 1,
-          "age": 22,
-          "search_rank": 385
+          "age": 24,
+          "search_rank": 690
         },
         {
           "player_id": "9753",
@@ -2516,7 +2516,7 @@
           "injury_status": "Questionable",
           "injury_notes": null,
           "depth_chart_position": "K",
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "years_exp": 12,
           "age": 35,
           "search_rank": 151
@@ -2651,7 +2651,7 @@
           "injury_status": "Questionable",
           "injury_notes": null,
           "depth_chart_position": "K",
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "years_exp": 12,
           "age": 35,
           "search_rank": 151
@@ -7038,7 +7038,7 @@
       "matchup_id": 2,
       "starters": [
         "4943",
-        "12495",
+        "12472",
         "9753",
         "11632",
         "2216",
@@ -8470,7 +8470,7 @@
       "injury_status": "IR",
       "injury_notes": "Surgery",
       "depth_chart_position": null,
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "years_exp": 7,
       "age": 31,
       "search_rank": 55
@@ -9268,7 +9268,7 @@
       "injury_status": "Out",
       "injury_notes": "Sprain",
       "depth_chart_position": "RB",
-      "depth_chart_order": 6,
+      "depth_chart_order": 7,
       "years_exp": 2,
       "age": 25,
       "search_rank": 141
@@ -12023,7 +12023,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 11,
+      "depth_chart_order": 5,
       "years_exp": 0,
       "age": 23,
       "search_rank": 408
