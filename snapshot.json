@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:47:20.255Z",
+  "generated_at": "2026-12-26T12:56:05.314Z",
   "snapshot_version": 2,
   "week": 16,
   "league": {
@@ -71,8 +71,8 @@
       "daily_waivers_last_ran": 26
     },
     "avatar": "6ebd9409b8747b8f22f298f3796d18ce",
-    "company_id": null,
     "league_id": "1395682393989328896",
+    "company_id": null,
     "shard": 240,
     "season": "2026",
     "season_type": "regular",
@@ -228,7 +228,6 @@
       "idp_tkl_ast": 0
     },
     "last_message_id": "1442255233882288128",
-    "draft_id": "1395682396505935872",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -237,6 +236,7 @@
     "last_message_text_map": null,
     "last_message_time": 1798222952865,
     "last_pinned_message_id": null,
+    "draft_id": "1395682396505935872",
     "last_read_id": null,
     "previous_league_id": null,
     "roster_positions": [
@@ -2157,7 +2157,7 @@
           "injury_status": "IR",
           "injury_notes": "Surgery",
           "depth_chart_position": "LWR",
-          "depth_chart_order": 5,
+          "depth_chart_order": 6,
           "years_exp": 12,
           "age": 34,
           "search_rank": 46
@@ -3885,7 +3885,7 @@
         "7564",
         "8146",
         "8131",
-        "13279",
+        "13296",
         "5119",
         "DEN"
       ],
@@ -4023,23 +4023,23 @@
           "search_rank": 105
         },
         {
-          "player_id": "13279",
-          "full_name": "Carnell Tate",
-          "first_name": "Carnell",
-          "last_name": "Tate",
+          "player_id": "13296",
+          "full_name": "Caleb Douglas",
+          "first_name": "Caleb",
+          "last_name": "Douglas",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "TEN",
+          "team": "MIA",
           "status": "Active",
-          "injury_status": "Out",
-          "injury_notes": "Sprain",
+          "injury_status": null,
+          "injury_notes": null,
           "depth_chart_position": "RWR",
-          "depth_chart_order": 9,
+          "depth_chart_order": 1,
           "years_exp": 0,
-          "age": 21,
-          "search_rank": 61
+          "age": 23,
+          "search_rank": 199
         },
         {
           "player_id": "5119",
@@ -4527,7 +4527,7 @@
           ],
           "team": "BUF",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "injury_notes": null,
           "depth_chart_position": "TE",
           "depth_chart_order": 1,
@@ -4605,7 +4605,7 @@
           ],
           "team": "BUF",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "injury_notes": null,
           "depth_chart_position": "TE",
           "depth_chart_order": 1,
@@ -7353,7 +7353,7 @@
         "7564",
         "8146",
         "8131",
-        "13279",
+        "13296",
         "5119",
         "DEN"
       ],
@@ -8153,7 +8153,7 @@
       "injury_status": "IR",
       "injury_notes": "Sprain",
       "depth_chart_position": null,
-      "depth_chart_order": 7,
+      "depth_chart_order": 8,
       "years_exp": 3,
       "age": 25,
       "search_rank": 4
@@ -8286,7 +8286,7 @@
       "injury_status": "IR",
       "injury_notes": "Surgery",
       "depth_chart_position": "RB",
-      "depth_chart_order": 9,
+      "depth_chart_order": 10,
       "years_exp": 0,
       "age": 23,
       "search_rank": 52
@@ -9426,7 +9426,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "RB",
-      "depth_chart_order": 2,
+      "depth_chart_order": 4,
       "years_exp": 9,
       "age": 30,
       "search_rank": 164
@@ -11497,7 +11497,7 @@
       "injury_status": "IR",
       "injury_notes": "Surgery",
       "depth_chart_position": "TE",
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "years_exp": 1,
       "age": 25,
       "search_rank": 371
@@ -11668,7 +11668,7 @@
       "injury_status": "Out",
       "injury_notes": null,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 9,
+      "depth_chart_order": 6,
       "years_exp": 0,
       "age": 24,
       "search_rank": 392
@@ -11953,7 +11953,7 @@
       "injury_status": "Out",
       "injury_notes": null,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 10,
+      "depth_chart_order": 5,
       "years_exp": 1,
       "age": 24,
       "search_rank": 419
