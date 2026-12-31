@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:11:24.107Z",
+  "generated_at": "2026-12-31T14:26:32.004Z",
   "snapshot_version": 2,
   "week": 17,
   "league": {
@@ -71,8 +71,8 @@
       "daily_waivers_last_ran": 26
     },
     "avatar": "6ebd9409b8747b8f22f298f3796d18ce",
-    "league_id": "1395682393989328896",
     "company_id": null,
+    "league_id": "1395682393989328896",
     "shard": 240,
     "season": "2026",
     "season_type": "regular",
@@ -228,7 +228,6 @@
       "idp_tkl_ast": 0
     },
     "last_message_id": "1444147757223784448",
-    "draft_id": "1395682396505935872",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -237,6 +236,7 @@
     "last_message_text_map": null,
     "last_message_time": 1798674165592,
     "last_pinned_message_id": null,
+    "draft_id": "1395682396505935872",
     "last_read_id": null,
     "previous_league_id": null,
     "roster_positions": [
@@ -406,7 +406,7 @@
         "injury_status": "Questionable",
         "injury_notes": null,
         "depth_chart_position": "SWR",
-        "depth_chart_order": 1,
+        "depth_chart_order": 2,
         "years_exp": 7,
         "age": 30,
         "search_rank": 130
@@ -674,7 +674,7 @@
         "injury_status": "Questionable",
         "injury_notes": null,
         "depth_chart_position": "SWR",
-        "depth_chart_order": 1,
+        "depth_chart_order": 2,
         "years_exp": 7,
         "age": 30,
         "search_rank": 130
@@ -920,7 +920,7 @@
           "injury_status": "Questionable",
           "injury_notes": null,
           "depth_chart_position": "SWR",
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "years_exp": 7,
           "age": 30,
           "search_rank": 130
@@ -1188,7 +1188,7 @@
           "injury_status": "Questionable",
           "injury_notes": null,
           "depth_chart_position": "SWR",
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "years_exp": 7,
           "age": 30,
           "search_rank": 130
@@ -1663,7 +1663,7 @@
           "injury_status": "Questionable",
           "injury_notes": "Tendinitis",
           "depth_chart_position": "LWR",
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "years_exp": 12,
           "age": 33,
           "search_rank": 60
@@ -1946,7 +1946,7 @@
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RWR",
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "years_exp": 1,
           "age": 23,
           "search_rank": 118
@@ -2081,7 +2081,7 @@
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RWR",
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "years_exp": 1,
           "age": 23,
           "search_rank": 118
@@ -6563,7 +6563,7 @@
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "LWR",
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "years_exp": 4,
           "age": 27,
           "search_rank": 64
@@ -6869,7 +6869,7 @@
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "LWR",
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "years_exp": 4,
           "age": 27,
           "search_rank": 64
@@ -7711,12 +7711,12 @@
       "adds": {
         "1479": 5
       },
-      "drops": {
-        "9225": 5
-      },
       "consenter_ids": [
         5
       ],
+      "drops": {
+        "9225": 5
+      },
       "roster_ids": [
         5
       ],
@@ -7784,12 +7784,12 @@
       "adds": {
         "CLE": 5
       },
-      "drops": {
-        "6797": 5
-      },
       "consenter_ids": [
         5
       ],
+      "drops": {
+        "6797": 5
+      },
       "roster_ids": [
         5
       ],
@@ -7857,12 +7857,12 @@
       "adds": {
         "BUF": 10
       },
-      "drops": {
-        "LAC": 10
-      },
       "consenter_ids": [
         10
       ],
+      "drops": {
+        "LAC": 10
+      },
       "roster_ids": [
         10
       ],
