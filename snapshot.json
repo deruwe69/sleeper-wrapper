@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:35:06.924Z",
+  "generated_at": "2026-12-31T06:11:24.107Z",
   "snapshot_version": 2,
   "week": 17,
   "league": {
@@ -71,8 +71,8 @@
       "daily_waivers_last_ran": 26
     },
     "avatar": "6ebd9409b8747b8f22f298f3796d18ce",
-    "company_id": null,
     "league_id": "1395682393989328896",
+    "company_id": null,
     "shard": 240,
     "season": "2026",
     "season_type": "regular",
@@ -227,23 +227,18 @@
       "st_ff": 0,
       "idp_tkl_ast": 0
     },
-    "last_message_id": "1444083980264554496",
+    "last_message_id": "1444147757223784448",
+    "draft_id": "1395682396505935872",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798658959980,
-    "draft_id": "1395682396505935872",
+    "last_message_time": 1798674165592,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "previous_league_id": null,
-    "bracket_id": 1438820101842296800,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438820101842296800,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -261,6 +256,11 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438820101842296800,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438820101842296800,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 12
   },
   "nfl_state": {
@@ -406,7 +406,7 @@
         "injury_status": "Questionable",
         "injury_notes": null,
         "depth_chart_position": "SWR",
-        "depth_chart_order": 2,
+        "depth_chart_order": 1,
         "years_exp": 7,
         "age": 30,
         "search_rank": 130
@@ -674,7 +674,7 @@
         "injury_status": "Questionable",
         "injury_notes": null,
         "depth_chart_position": "SWR",
-        "depth_chart_order": 2,
+        "depth_chart_order": 1,
         "years_exp": 7,
         "age": 30,
         "search_rank": 130
@@ -920,7 +920,7 @@
           "injury_status": "Questionable",
           "injury_notes": null,
           "depth_chart_position": "SWR",
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "years_exp": 7,
           "age": 30,
           "search_rank": 130
@@ -1188,7 +1188,7 @@
           "injury_status": "Questionable",
           "injury_notes": null,
           "depth_chart_position": "SWR",
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "years_exp": 7,
           "age": 30,
           "search_rank": 130
@@ -1663,7 +1663,7 @@
           "injury_status": "Questionable",
           "injury_notes": "Tendinitis",
           "depth_chart_position": "LWR",
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "years_exp": 12,
           "age": 33,
           "search_rank": 60
@@ -1946,7 +1946,7 @@
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RWR",
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "years_exp": 1,
           "age": 23,
           "search_rank": 118
@@ -2081,7 +2081,7 @@
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "RWR",
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "years_exp": 1,
           "age": 23,
           "search_rank": 118
@@ -2856,12 +2856,12 @@
         "4046",
         "9509",
         "12481",
-        "7569",
+        "1479",
         "9756",
         "12506",
         "13287",
         "12961",
-        "MIN"
+        "CLE"
       ],
       "player_ids": [
         "12481",
@@ -2870,14 +2870,14 @@
         "12961",
         "13287",
         "13345",
+        "1479",
         "4046",
         "5850",
-        "6797",
         "7569",
-        "9225",
         "9506",
         "9509",
         "9756",
+        "CLE",
         "MIN"
       ],
       "reserve_ids": [],
@@ -2940,23 +2940,23 @@
           "search_rank": 37
         },
         {
-          "player_id": "7569",
-          "full_name": "Nico Collins",
-          "first_name": "Nico",
-          "last_name": "Collins",
+          "player_id": "1479",
+          "full_name": "Keenan Allen",
+          "first_name": "Keenan",
+          "last_name": "Allen",
           "position": "WR",
           "fantasy_positions": [
             "WR"
           ],
-          "team": "HOU",
+          "team": "SF",
           "status": "Active",
           "injury_status": null,
           "injury_notes": null,
-          "depth_chart_position": "LWR",
-          "depth_chart_order": 1,
-          "years_exp": 5,
-          "age": 27,
-          "search_rank": 23
+          "depth_chart_position": "RWR",
+          "depth_chart_order": 3,
+          "years_exp": 13,
+          "age": 34,
+          "search_rank": 180
         },
         {
           "player_id": "9756",
@@ -3035,15 +3035,15 @@
           "search_rank": 327
         },
         {
-          "player_id": "MIN",
-          "full_name": "Minnesota Vikings",
-          "first_name": "Minnesota",
-          "last_name": "Vikings",
+          "player_id": "CLE",
+          "full_name": "Cleveland Browns",
+          "first_name": "Cleveland",
+          "last_name": "Browns",
           "position": "DEF",
           "fantasy_positions": [
             "DEF"
           ],
-          "team": "MIN",
+          "team": "CLE",
           "status": null,
           "injury_status": null,
           "injury_notes": null,
@@ -3170,6 +3170,25 @@
           "search_rank": 118
         },
         {
+          "player_id": "1479",
+          "full_name": "Keenan Allen",
+          "first_name": "Keenan",
+          "last_name": "Allen",
+          "position": "WR",
+          "fantasy_positions": [
+            "WR"
+          ],
+          "team": "SF",
+          "status": "Active",
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": "RWR",
+          "depth_chart_order": 3,
+          "years_exp": 13,
+          "age": 34,
+          "search_rank": 180
+        },
+        {
           "player_id": "4046",
           "full_name": "Patrick Mahomes",
           "first_name": "Patrick",
@@ -3208,25 +3227,6 @@
           "search_rank": 20
         },
         {
-          "player_id": "6797",
-          "full_name": "Justin Herbert",
-          "first_name": "Justin",
-          "last_name": "Herbert",
-          "position": "QB",
-          "fantasy_positions": [
-            "QB"
-          ],
-          "team": "LAC",
-          "status": "Active",
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "QB",
-          "depth_chart_order": 1,
-          "years_exp": 6,
-          "age": 28,
-          "search_rank": 33
-        },
-        {
           "player_id": "7569",
           "full_name": "Nico Collins",
           "first_name": "Nico",
@@ -3244,25 +3244,6 @@
           "years_exp": 5,
           "age": 27,
           "search_rank": 23
-        },
-        {
-          "player_id": "9225",
-          "full_name": "Tank Bigsby",
-          "first_name": "Tank",
-          "last_name": "Bigsby",
-          "position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "team": "PHI",
-          "status": "Active",
-          "injury_status": null,
-          "injury_notes": null,
-          "depth_chart_position": "RB",
-          "depth_chart_order": 1,
-          "years_exp": 3,
-          "age": 24,
-          "search_rank": 147
         },
         {
           "player_id": "9506",
@@ -3320,6 +3301,25 @@
           "years_exp": 3,
           "age": 24,
           "search_rank": 99
+        },
+        {
+          "player_id": "CLE",
+          "full_name": "Cleveland Browns",
+          "first_name": "Cleveland",
+          "last_name": "Browns",
+          "position": "DEF",
+          "fantasy_positions": [
+            "DEF"
+          ],
+          "team": "CLE",
+          "status": null,
+          "injury_status": null,
+          "injury_notes": null,
+          "depth_chart_position": null,
+          "depth_chart_order": null,
+          "years_exp": null,
+          "age": null,
+          "search_rank": null
         },
         {
           "player_id": "MIN",
@@ -3579,7 +3579,7 @@
           ],
           "team": "SEA",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "injury_notes": null,
           "depth_chart_position": "RB",
           "depth_chart_order": 2,
@@ -4703,7 +4703,7 @@
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "LWR",
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "years_exp": 10,
           "age": 32,
           "search_rank": 679
@@ -6563,7 +6563,7 @@
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "LWR",
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "years_exp": 4,
           "age": 27,
           "search_rank": 64
@@ -6869,7 +6869,7 @@
           "injury_status": null,
           "injury_notes": null,
           "depth_chart_position": "LWR",
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "years_exp": 4,
           "age": 27,
           "search_rank": 64
@@ -7209,14 +7209,14 @@
         "12961",
         "13287",
         "13345",
+        "1479",
         "4046",
         "5850",
-        "6797",
         "7569",
-        "9225",
         "9506",
         "9509",
         "9756",
+        "CLE",
         "MIN"
       ],
       "roster_id": 5,
@@ -7226,12 +7226,12 @@
         "4046",
         "9509",
         "12481",
-        "7569",
+        "1479",
         "9756",
         "12506",
         "13287",
         "12961",
-        "MIN"
+        "CLE"
       ],
       "starters_points": [
         0,
@@ -7245,11 +7245,10 @@
         0
       ],
       "players_points": {
+        "1479": 0,
         "4046": 0,
         "5850": 0,
-        "6797": 0,
         "7569": 0,
-        "9225": 0,
         "9506": 0,
         "9509": 0,
         "9756": 0,
@@ -7259,6 +7258,7 @@
         "12961": 0,
         "13287": 0,
         "13345": 0,
+        "CLE": 0,
         "MIN": 0
       }
     },
@@ -7702,6 +7702,152 @@
       "status": "complete",
       "type": "free_agent",
       "metadata": null,
+      "created": 1798674165566,
+      "settings": null,
+      "leg": 17,
+      "draft_picks": [],
+      "creator": "453866975160954880",
+      "transaction_id": "1444147757118935040",
+      "adds": {
+        "1479": 5
+      },
+      "drops": {
+        "9225": 5
+      },
+      "consenter_ids": [
+        5
+      ],
+      "roster_ids": [
+        5
+      ],
+      "status_updated": 1798674165566,
+      "waiver_budget": [],
+      "added_players": [
+        {
+          "roster_id": 5,
+          "player": {
+            "player_id": "1479",
+            "full_name": "Keenan Allen",
+            "first_name": "Keenan",
+            "last_name": "Allen",
+            "position": "WR",
+            "fantasy_positions": [
+              "WR"
+            ],
+            "team": "SF",
+            "status": "Active",
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": "RWR",
+            "depth_chart_order": 3,
+            "years_exp": 13,
+            "age": 34,
+            "search_rank": 180
+          }
+        }
+      ],
+      "dropped_players": [
+        {
+          "roster_id": 5,
+          "player": {
+            "player_id": "9225",
+            "full_name": "Tank Bigsby",
+            "first_name": "Tank",
+            "last_name": "Bigsby",
+            "position": "RB",
+            "fantasy_positions": [
+              "RB"
+            ],
+            "team": "PHI",
+            "status": "Active",
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": "RB",
+            "depth_chart_order": 1,
+            "years_exp": 3,
+            "age": 24,
+            "search_rank": 147
+          }
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1798674063638,
+      "settings": null,
+      "leg": 17,
+      "draft_picks": [],
+      "creator": "453866975160954880",
+      "transaction_id": "1444147329597734912",
+      "adds": {
+        "CLE": 5
+      },
+      "drops": {
+        "6797": 5
+      },
+      "consenter_ids": [
+        5
+      ],
+      "roster_ids": [
+        5
+      ],
+      "status_updated": 1798674063638,
+      "waiver_budget": [],
+      "added_players": [
+        {
+          "roster_id": 5,
+          "player": {
+            "player_id": "CLE",
+            "full_name": "Cleveland Browns",
+            "first_name": "Cleveland",
+            "last_name": "Browns",
+            "position": "DEF",
+            "fantasy_positions": [
+              "DEF"
+            ],
+            "team": "CLE",
+            "status": null,
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": null,
+            "depth_chart_order": null,
+            "years_exp": null,
+            "age": null,
+            "search_rank": null
+          }
+        }
+      ],
+      "dropped_players": [
+        {
+          "roster_id": 5,
+          "player": {
+            "player_id": "6797",
+            "full_name": "Justin Herbert",
+            "first_name": "Justin",
+            "last_name": "Herbert",
+            "position": "QB",
+            "fantasy_positions": [
+              "QB"
+            ],
+            "team": "LAC",
+            "status": "Active",
+            "injury_status": null,
+            "injury_notes": null,
+            "depth_chart_position": "QB",
+            "depth_chart_order": 1,
+            "years_exp": 6,
+            "age": 28,
+            "search_rank": 33
+          }
+        }
+      ]
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
       "created": 1798658959956,
       "settings": null,
       "leg": 17,
@@ -7870,6 +8016,25 @@
       "search_rank": 27
     },
     {
+      "player_id": "6797",
+      "full_name": "Justin Herbert",
+      "first_name": "Justin",
+      "last_name": "Herbert",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "team": "LAC",
+      "status": "Active",
+      "injury_status": null,
+      "injury_notes": null,
+      "depth_chart_position": "QB",
+      "depth_chart_order": 1,
+      "years_exp": 6,
+      "age": 28,
+      "search_rank": 33
+    },
+    {
       "player_id": "12529",
       "full_name": "TreVeyon Henderson",
       "first_name": "TreVeyon",
@@ -7997,7 +8162,7 @@
       "injury_status": "Questionable",
       "injury_notes": null,
       "depth_chart_position": "LWR",
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "years_exp": 2,
       "age": 24,
       "search_rank": 75
@@ -8801,6 +8966,25 @@
       "search_rank": 147
     },
     {
+      "player_id": "9225",
+      "full_name": "Tank Bigsby",
+      "first_name": "Tank",
+      "last_name": "Bigsby",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "team": "PHI",
+      "status": "Active",
+      "injury_status": null,
+      "injury_notes": null,
+      "depth_chart_position": "RB",
+      "depth_chart_order": 1,
+      "years_exp": 3,
+      "age": 24,
+      "search_rank": 147
+    },
+    {
       "player_id": "8111",
       "full_name": "Cade Otton",
       "first_name": "Cade",
@@ -9390,25 +9574,6 @@
       "search_rank": 180
     },
     {
-      "player_id": "1479",
-      "full_name": "Keenan Allen",
-      "first_name": "Keenan",
-      "last_name": "Allen",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "team": "SF",
-      "status": "Active",
-      "injury_status": null,
-      "injury_notes": null,
-      "depth_chart_position": "RWR",
-      "depth_chart_order": 3,
-      "years_exp": 13,
-      "age": 34,
-      "search_rank": 180
-    },
-    {
       "player_id": "9757",
       "full_name": "Kendre Miller",
       "first_name": "Kendre",
@@ -9609,7 +9774,7 @@
       ],
       "team": "NYG",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "SWR",
       "depth_chart_order": 3,
@@ -9878,7 +10043,7 @@
       "injury_status": "Questionable",
       "injury_notes": "Sprain",
       "depth_chart_position": "QB",
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "years_exp": 13,
       "age": 36,
       "search_rank": 210
@@ -10448,7 +10613,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "TE",
-      "depth_chart_order": 6,
+      "depth_chart_order": 7,
       "years_exp": 4,
       "age": 29,
       "search_rank": 295
@@ -11360,7 +11525,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "QB",
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "years_exp": 0,
       "age": 23,
       "search_rank": 398
@@ -11740,7 +11905,7 @@
       "injury_status": "IR",
       "injury_notes": "Surgery",
       "depth_chart_position": "RB",
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "years_exp": 4,
       "age": 28,
       "search_rank": 443
@@ -12310,7 +12475,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "TE",
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "years_exp": 6,
       "age": 27,
       "search_rank": 488
@@ -12329,7 +12494,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "RB",
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "years_exp": 0,
       "age": 23,
       "search_rank": 488
@@ -12861,7 +13026,7 @@
       "injury_status": "IR",
       "injury_notes": null,
       "depth_chart_position": "RWR",
-      "depth_chart_order": 6,
+      "depth_chart_order": 9,
       "years_exp": 0,
       "age": 23,
       "search_rank": 508
@@ -13433,7 +13598,7 @@
       "depth_chart_position": "RB",
       "depth_chart_order": 4,
       "years_exp": 0,
-      "age": 24,
+      "age": 25,
       "search_rank": 534
     },
     {
@@ -13452,25 +13617,6 @@
       "depth_chart_position": "LWR",
       "depth_chart_order": 4,
       "years_exp": 4,
-      "age": 29,
-      "search_rank": 534
-    },
-    {
-      "player_id": "6039",
-      "full_name": "Ty Johnson",
-      "first_name": "Ty",
-      "last_name": "Johnson",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "team": "BUF",
-      "status": "Active",
-      "injury_status": null,
-      "injury_notes": null,
-      "depth_chart_position": "RB",
-      "depth_chart_order": 2,
-      "years_exp": 7,
       "age": 29,
       "search_rank": 534
     }
