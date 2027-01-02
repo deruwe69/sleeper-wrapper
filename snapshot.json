@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:01:07.157Z",
+  "generated_at": "2027-01-02T13:36:44.633Z",
   "snapshot_version": 2,
   "week": 17,
   "league": {
@@ -73,10 +73,6 @@
     "avatar": "6ebd9409b8747b8f22f298f3796d18ce",
     "company_id": null,
     "league_id": "1395682393989328896",
-    "shard": 240,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
     "scoring_settings": {
       "sack": 1,
       "qb_hit": 0,
@@ -227,7 +223,11 @@
       "st_ff": 0,
       "idp_tkl_ast": 0
     },
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "last_message_id": "1444742030000427008",
+    "shard": 240,
     "last_author_avatar": "e2f73908bf90f0162340be48f2e01757",
     "last_author_display_name": "2Pug",
     "last_author_id": "453866975160954880",
@@ -236,14 +236,9 @@
     "last_message_text_map": null,
     "last_message_time": 1798815851262,
     "last_pinned_message_id": null,
-    "draft_id": "1395682396505935872",
     "last_read_id": null,
+    "draft_id": "1395682396505935872",
     "previous_league_id": null,
-    "bracket_id": 1438820101842296800,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438820101842296800,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -261,6 +256,11 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438820101842296800,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438820101842296800,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 12
   },
   "nfl_state": {
@@ -7711,12 +7711,12 @@
       "adds": {
         "13414": 5
       },
-      "drops": {
-        "MIN": 5
-      },
       "consenter_ids": [
         5
       ],
+      "drops": {
+        "MIN": 5
+      },
       "roster_ids": [
         5
       ],
@@ -7784,12 +7784,12 @@
       "adds": {
         "1479": 5
       },
-      "drops": {
-        "9225": 5
-      },
       "consenter_ids": [
         5
       ],
+      "drops": {
+        "9225": 5
+      },
       "roster_ids": [
         5
       ],
@@ -7857,12 +7857,12 @@
       "adds": {
         "CLE": 5
       },
-      "drops": {
-        "6797": 5
-      },
       "consenter_ids": [
         5
       ],
+      "drops": {
+        "6797": 5
+      },
       "roster_ids": [
         5
       ],
@@ -7930,12 +7930,12 @@
       "adds": {
         "BUF": 10
       },
-      "drops": {
-        "LAC": 10
-      },
       "consenter_ids": [
         10
       ],
+      "drops": {
+        "LAC": 10
+      },
       "roster_ids": [
         10
       ],
@@ -11522,7 +11522,7 @@
       "injury_status": null,
       "injury_notes": null,
       "depth_chart_position": "SWR",
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "years_exp": 0,
       "age": 24,
       "search_rank": 392
